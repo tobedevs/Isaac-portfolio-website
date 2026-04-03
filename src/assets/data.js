@@ -55,16 +55,16 @@ const data = {
       livelink: "https://tobedevs.github.io/Fade-Master/"
     },
     {
-      title: "Spendwise - Budget Tracker",
-      description: "A simple, responsive personal finance app built from scratch. Users can log income, create spending plans, track remaining budget, and switch between light/dark themes. Data persists locally using browser storage — no backend required.",
+      title: "My E-Commerce Website",
+      description: "A modern, high-performance React e-commerce storefront powered by Vite, featuring a dynamic product grid and a seamless, responsive shopping experience.",
       tags: [
-        "HTML",
-        "CSS",
+        "React",
+        "E-Commerce",
         "JavaScript",
-        "localStorage"
+        "frontend"
       ],
-      link: "https://github.com/tobedevs/Isaac-portfolio-website",
-      livelink: "https://tobedevs.github.io/spendwise/skip.html"
+      link: "https://github.com/tobedevs/my-e-commerce-website",
+      livelink: "https://tobedevs.github.io/my-e-commerce-website/"
     }
   ]
 };
