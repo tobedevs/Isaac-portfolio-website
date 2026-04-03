@@ -5,7 +5,7 @@
   "description": "My personal portfolio website showcasing my projects and skills",
   "author": "Tobechukwu",
   "license": "MIT",
-  "homepage": "https://tobedevs.github.io/Tobe-portfolio-website",
+  "homepage": "https://tobedevs.github.io/Isaac-portfolio-website/",
   "scripts": {
     "start": "react-scripts start",
     "build": "react-scripts build",
