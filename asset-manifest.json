@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/Isaac-portfolio-website/static/css/main.36f3837b.css",
+    "main.js": "/Isaac-portfolio-website/static/js/main.33ae7f41.js",
+    "static/media/my-profile.jpg": "/Isaac-portfolio-website/static/media/my-profile.696977f2b04366fbaff6.jpg",
+    "index.html": "/Isaac-portfolio-website/index.html",
+    "main.36f3837b.css.map": "/Isaac-portfolio-website/static/css/main.36f3837b.css.map",
+    "main.33ae7f41.js.map": "/Isaac-portfolio-website/static/js/main.33ae7f41.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.36f3837b.css",
+    "static/js/main.33ae7f41.js"
+  ]
+}
